@@ -16,7 +16,7 @@ sfc /scannow
 echo Stage 3 complete. 
 
 echo stage 4: Defragmentation of drive C
-defrag c: /u/ v
+defrag C: /o /u/ v
 echo Stage 4 complete. 
 
 echo stage 5: DISM(image corruption scan)
