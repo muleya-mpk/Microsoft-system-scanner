@@ -59,12 +59,12 @@ STAGES = [
     },
     {
         "id":      4,
-        "title":   "Drive Defragmentation",
-        "cmd":     "defrag C: /u /v",
-        "desc":    "Defragments C: drive. Skip if drive is an SSD.",
-        "good":    "Defragmentation complete.",
-        "warn":    "SSD users: skip this stage — Windows handles it automatically.",
-        "ssd_ok":  False,
+        "title":   "Drive Optimization",
+        "cmd":     "defrag C: /O /U /V",
+        "desc":    "Optimizes C: using the method Windows selects for its media type.",
+        "good":    "Drive optimization complete.",
+        "warn":    "Windows applies SSD-appropriate optimization, including TRIM where supported.",
+        "ssd_ok":  True,
     },
     {
         "id":      5,
@@ -78,7 +78,7 @@ STAGES = [
 ]
 
 
-# ── Helpers ──────────────────────────────────────────────────────────────────
+# ── Helpers ─────────────────────────────────────────────────────────────────
 def is_admin():
     try:
         return ctypes.windll.shell32.IsUserAnAdmin()
