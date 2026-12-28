@@ -60,7 +60,7 @@ STAGES = [
     {
         "id":      4,
         "title":   "Drive Optimization",
-        "cmd":     "defrag C: /O /U /V",
+        "cmd":     "defrag C: /O /U ",
         "desc":    "Optimizes C: using the method Windows selects for its media type.",
         "good":    "Drive optimization complete.",
         "warn":    "Windows applies SSD-appropriate optimization, including TRIM where supported.",
@@ -69,10 +69,10 @@ STAGES = [
     {
         "id":      5,
         "title":   "DISM Image Scan",
-        "cmd":     "DISM /Online /Cleanup-Image /ScanHealth",
-        "desc":    "Scans the Windows component store for corruption.",
+        "cmd":     "DISM /Online /Cleanup-Image /RestoreHealth",
+        "desc":    "Scans the Windows component store for corruption and automatically repairs them.",
         "good":    "No component store corruption detected.",
-        "warn":    "If corruption found, run RestoreHealth in Final Actions.",
+        "warn":    "If corruption found, make sure you're connected to internet and let it repairs the files.",
         "ssd_ok":  True,
     },
 ]
