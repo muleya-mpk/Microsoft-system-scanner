@@ -20,7 +20,7 @@ defrag C: /o /u/ v
 echo Stage 4 complete. 
 
 echo stage 5: DISM(image corruption scan)
-DSIM /Online /Cleanup-Image /ScanHealth
+DISM /Online /Cleanup-Image /RestoreHealth
 echo stage 5 complete. Read through each stage and confirm no problems have been detected in the system files.
 pause;
 
