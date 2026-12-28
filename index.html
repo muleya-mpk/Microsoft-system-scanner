@@ -556,8 +556,8 @@
       <div class="stage-title">Drive Optimization</div>
       <div class="stage-desc">Optimizes drive C: using the method Windows selects for its media type.</div>
       <div class="cmd-block">
-        <span class="cmd-text"><span class="cmd-prompt">C:\></span>defrag C: /O /U /V</span>
-        <button class="copy-btn" onclick="copyCmd(this, 'defrag C: /O /U /V')">Copy</button>
+        <span class="cmd-text"><span class="cmd-prompt">C:\></span>defrag C: /O /U </span>
+        <button class="copy-btn" onclick="copyCmd(this, 'defrag C: /O /U')">Copy</button>
       </div>
       <div class="stage-result">
         <strong>✓ Windows selects the appropriate optimization.</strong> Progress is shown with <code>/U</code>; details are printed with <code>/V</code>.<br>
@@ -574,8 +574,8 @@
       <div class="stage-title">DISM Image Scan</div>
       <div class="stage-desc">Uses the Deployment Image Servicing tool to check the Windows component store for corruption. More thorough than SFC — can repair files that SFC cannot.</div>
       <div class="cmd-block">
-        <span class="cmd-text"><span class="cmd-prompt">C:\></span>DISM /Online /Cleanup-Image /ScanHealth</span>
-        <button class="copy-btn" onclick="copyCmd(this, 'DISM /Online /Cleanup-Image /ScanHealth')">Copy</button>
+        <span class="cmd-text"><span class="cmd-prompt">C:\></span>DISM /Online /Cleanup-Image /RestoreHealth</span>
+        <button class="copy-btn" onclick="copyCmd(this, 'DISM /Online /Cleanup-Image /RestoreHealth')">Copy</button>
       </div>
       <div class="stage-result">
         <strong>✓ Good result:</strong> "No component store corruption detected."<br>
